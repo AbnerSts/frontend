@@ -1,0 +1,86 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Document</title>  
+    
+</head>  
+<body>  
+
+        <
+    <button onclick="turngreen()">Turn Green</button>
+    <button onclick="turnred()">Turn Red</button>
+
+
+    <script>
+
+        ///task 1
+        let productName = "Iphone";
+        let price = 800.00;
+        let category = "Mobile Phone"
+
+        console.log(`product: ${productName} price: ${price} category: ${category}`);
+
+       ///task 2
+
+        let strVar = "Javacript is super fun!";
+        console.log(`Length: ${strVar.length} First character: ${strVar[0]} last character:  ${strVar[strVar.length-1]};`)
+
+        ///task 3
+
+        let userMail = "John.Doe@Gmail.com";
+        console.log(`Output: ${userMail.trim().toLowerCase()}`);
+
+        ///task 4
+
+        function getFinalPrice(price, discount, tax) {
+            let finalPrice = price - discount;
+            finalPrice = finalPrice + (finalPrice * tax);
+            return finalPrice;
+        }
+
+        let result = getFinalPrice(100, 20, .2);
+            console.log(`Answer: ${result}`);
+
+
+
+        ///5 
+
+            let currentSpeed = 0;
+            currentSpeed += 30;
+            currentSpeed *= 3;
+            currentSpeed--;
+
+            console.log(`Final Speed: ${currentSpeed}`);
+
+
+        ///6
+
+            function calcGrade(score, attendance){
+                if((score >= 80) && (attendance >= 90)) {
+                }
+                else{
+                    console.log(`unsuccessful`);
+                }
+            }
+        calcGrade(85,95);
+        
+        ///7
+        let varHeading = document.createElement("h3");
+        varHeading.innerText = "My Favourite Links";
+        document.body.appendChild(varHeading);
+
+        ///8
+
+        let varSubHeading = document.createElement("h2");
+        varSubHeading.innerText = "Updated via Js";
+        varSubHeading.style.color = "blue";
+        document.body.appendChild(varHeading)
+
+
+
+    </script>
+   
+</body>  
+</html>  

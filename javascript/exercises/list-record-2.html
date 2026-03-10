@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>List of Students</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            neonBlue: '#00eaff',
+            neonRed: '#ff1744'
+          },
+          boxShadow: {
+            neon: '0 0 20px rgba(0,234,255,0.6)',
+            neonStrong: '0 0 35px rgba(0,234,255,0.9)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gradient-to-br from-black via-gray-900 to-black text-gray-100 min-h-screen">
+
+  <!-- Header -->
+  <header class="text-center py-12">
+    <h1 class="text-5xl font-extrabold tracking-widest text-neonBlue drop-shadow-[0_0_20px_rgba(0,234,255,0.9)]">
+      LIST OF STUDENTS
+    </h1>
+    <p class="mt-3 text-sm uppercase tracking-[0.3em] text-gray-400">
+      Neon Track Edition
+    </p>
+  </header>
+
+  <!-- Cards Grid -->
+  <main class="max-w-7xl mx-auto px-6 pb-16">
+    <div
+      id="studentsContainer"
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
+    ></div>
+  </main>
+
+  <script src="list-record-2.js"></script>
+</body>
+</html>

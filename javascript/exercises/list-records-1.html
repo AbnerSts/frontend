@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>List of Students</title>
+    
+    <style>
+
+            /* Soft floral background */
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    }
+
+    /* Title styling */
+    h1 {
+    text-align: center;
+    color: #2c3e50;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    font-family: 'Georgia', serif;
+    }
+
+    /* Table styling */
+    table {
+    width: 90%;
+    margin: 0 auto 50px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    th, td {
+    padding: 12px 20px;
+    text-align: left;
+    }
+
+    th {
+    background-color: #4caf50; /* Greenish header */
+    color: white;
+    font-size: 1.1em;
+    }
+
+    tr:nth-child(even) {
+    background-color: rgba(76, 175, 80, 0.1); /* soft green stripe */
+    }
+
+    tr:hover {
+    background-color: rgba(255, 192, 203, 0.3); /* soft pink hover */
+    cursor: pointer;
+    }
+
+    /* Rounded corners for first and last cells */
+    th:first-child, td:first-child {
+    border-radius: 10px 0 0 10px;
+    }
+
+    th:last-child, td:last-child {
+    border-radius: 0 10px 10px 0;
+    }
+
+    </style>
+
+
+</head>
+<body>
+
+  <!-- H1 title -->
+  <h1>List of Students</h1>
+
+  <!-- Table will be inserted here -->
+  <div id="studentsTable"></div>
+
+  <script src="list-records-1.js"></script>
+</body>
+</html>

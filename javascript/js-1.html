@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="script.js"> </script>
+</head>
+<body>
+    <h1 id="bigHeading">Heading</h1>
+
+    <p id="paraText">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, praesentium molestiae. In commodi esse distinctio aliquid consequuntur. Impedit dolor illo, pariatur, fuga rem totam consectetur distinctio, corporis molestiae aperiam accusamus!
+        </p>
+        <button onclick="updatebigHeading()">Update H1</button>
+        <button onmouseover="updatePara()">Update text</button>
+
+        <p><input type="text" id="firstName" placeholder="First Name"></p>
+        <p><input type="text" id="lastName" placeholder="last Name"></p>
+
+        <button onclick="processForm()">Submit Form</button>
+
+    <script>
+        console.log("Hello, World!")
+
+        let userFirstName;
+        let taxRate;
+        let firstName = "Joe";
+        let lastName = "Bloggs";
+        let favSinger = "Suzane Vega";
+        console.log(`My Name is ${firstName} ${lastName} and my favourite singer is ${favSinger}`)
+
+        let num1 = 20;  //number
+        let num2 = 23;
+
+        function doSomething() {
+            console.log("Hello from function")
+        }
+        doSomething();
+
+        function addTwoNumbers(numb1,numb2) {
+            let numTotal = numb1 + numb2;
+            console.log(`Total is ${numTotal}`);
+            return numTotal;
+
+        }
+        let varResult = addTwoNumbers(4,6);
+        console.log(`Total is: ${varResult}`);
+
+        function updatebigHeading() {
+
+        let bigHeading = document.getElementById("bigHeading");
+        bigHeading.style.color = "red";
+        bigHeading.style.backgroundColor = "blue";
+
+        bigHeading.innerText = "JS has changed me";
+        bigHeading.innerHTML = "JS has changed me <i>italics</i>"
+
+        function updatePara() {
+          let paraText = document.getElementById("paraText");
+          paraText.innerText = "New Text here";
+        }
+        }
+
+        function processForm() {
+          const firstName = document.getElementById('firstName').value;
+          const lastName = document.getElementById('lastName').value;
+          console.log(`Thank you: ${firstName} ${lastName}`);
+
+        }
+
+    </script>
+</body>
+</html>
