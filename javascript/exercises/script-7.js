@@ -1,3 +1,4 @@
+//Abner Dos Santos Almeida 76030
 // Function to update the status text
 function updateStatus() {
     // 1. Select the paragraph

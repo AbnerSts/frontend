@@ -1,3 +1,4 @@
+//Abner Dos Santos Almeida 76030
 // Array of objects named arrStudents with 10 records
 const arrStudents = [
   { firstName: "John", lastName: "Smith", email: "john.smith@email.com", grade: "A" },

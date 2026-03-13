@@ -1,3 +1,5 @@
+//Abner Dos Santos Almeida 76030
+
 // Get the button element
 const myButton = document.getElementById("myButton");
 
@@ -26,7 +28,7 @@ document.getElementById('outer').addEventListener('click', () => {
     console.log('Outer div clicked');
 });
   
-    // Add event listener to button
+    // Add event listener to button  
     myButton.addEventListener('click', e => {
     // Access properties of the event object
     console.log(e.target.id);        // ID of clicked element

@@ -1,3 +1,4 @@
+//Abner Dos Santos Almeida 76030
 // 1. Select the element by its ID
 const myHeading = document.getElementById("mainHeading");
 

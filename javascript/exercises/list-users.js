@@ -1,3 +1,4 @@
+//Abner Dos Santos Almeida 76030
 async function fetchUserData() {
    try {
        // The 'await' keyword pauses execution until the fetch Promise resolves
